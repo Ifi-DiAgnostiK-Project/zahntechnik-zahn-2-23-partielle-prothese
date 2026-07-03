@@ -36,7 +36,7 @@ Sie haben in den letzten Tagen den Herstellungsprozess sowie die Arbeits- und Hi
 
 ---------------
 
-![Zahnersatz](assets/images/unterkiefer_ansicht.jpg)<!-- style="width: 700px" -->
+![Gipsmodell eines Gebisses mit Zahnersatz bzw. Zahnkronen auf einem blauen Zahntechniker-Sockel vor dunklem Hintergrund.](assets/images/unterkiefer_ansicht.jpg "Zahnersatz und Zahnkronen auf einem dentalen Gipsmodell. Bild von [dental-inno via Pixabay](https://pixabay.com/de/photos/zahnersatz-z%C3%A4hne-zahntechniker-759928/), Pixabay Content License, veröffentlicht am 15. Mai 2015.")<!-- style="width: 700px" -->
 
 _Quelle: Pixabay, dental-inno_
 
@@ -76,7 +76,7 @@ Biokompatible Materialien in der Zahntechnik sind besonders wichtig, weil sie im
 </div>
 <div class="flex-child-2 center">
 
-![Implantate](assets/images/zahnersatz.jpg "_Quelle: Pixabay, Emergency Denture Repair_")<!-- style="max-width: 300px; width: 100%" -->
+![Hände in blauen Einweghandschuhen halten ein Zahnmodell mit Zahnersatz auf Implantatschrauben vor dunklem Hintergrund.](assets/images/zahnersatz.jpg "Zahnmodell mit Zahnersatz auf Implantatschrauben. Bild von [Emergency-Denture-Repair via Pixabay](https://pixabay.com/de/photos/zahnarzt-zahnersatz-gebiss-6225094/), Pixabay Content License, veröffentlicht am 4. Mai 2021.")<!-- style="max-width: 300px; width: 100%" -->
 
 </div>
 </section>
@@ -173,7 +173,7 @@ Welche Verbindungsarten in der zahntechnischen Anwendungen sind richtig benannt?
 </div>
 <div class="flex-child-2 center">
 
-![Dentist](assets/images/arbeiter_an_krone.jpg "_Quelle: Pixabay, wir-sind-klein_")<!-- style="max-width: 300px; width: 100%" -->
+![3D-Illustration eines menschlichen Gebisses mit Ober- und Unterkiefer sowie sichtbaren Zähnen.](assets/images/arbeiter_an_krone.jpg "3D-Modell eines menschlichen Gebisses mit Kiefer und Zähnen. Bild von [LionFive via Pixabay](https://pixabay.com/de/illustrations/z%C3%A4hne-kiefer-3d-modell-2833423/), Pixabay Content License, veröffentlicht am 11. Oktober 2017.")<!-- style="max-width: 300px; width: 100%" -->
 
 </div>
 </section>
@@ -227,7 +227,7 @@ Welche Lote werden in der Zahntechnik unterschieden?
 
 </div>
 <div class="flex-child-2 center">
-![Fragezeichen](assets/images/fragezeichen.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 200px; width: 100%" -->
+![Rotes Fragezeichen als Symbol für Fragen, Hilfe und Antworten.](assets/images/fragezeichen.jpg "Fragezeichen als Symbol für Fragen, Hilfe und Antworten. Bild von [geralt via Pixabay](https://pixabay.com/de/photos/frage-fragezeichen-hilfe-antwort-2309042/), Pixabay Content License.")<!-- style="max-width: 200px; width: 100%" -->
 
 </div>
 </section>
@@ -266,7 +266,7 @@ Welche Lote werden in der Zahntechnik unterschieden?
 
 </div>
 <div class="flex-child-2 center">
-![Fragezeichen](assets/images/fragezeichen.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 200px; width: 100%" -->
+![Rotes Fragezeichen als Symbol für Fragen, Hilfe und Antworten.](assets/images/fragezeichen.jpg "Fragezeichen als Symbol für Fragen, Hilfe und Antworten. Bild von [geralt via Pixabay](https://pixabay.com/de/photos/frage-fragezeichen-hilfe-antwort-2309042/), Pixabay Content License.")<!-- style="max-width: 200px; width: 100%" -->
 
 </div>
 </section>
@@ -314,7 +314,7 @@ Ziehe die richtigen Antworten in das Feld.
 
 </div>
 <div class="flex-child-2 center">
-![Zähne](assets/images/arbeiter_an_gebiss.jpg "_Quelle: Pixabay, marcofedermann_")<!-- style="max-width: 300px; width: 100%" -->
+![Nahaufnahme eines geöffneten Mundes mit sichtbaren Zähnen während einer zahnärztlichen Untersuchung.](assets/images/arbeiter_an_gebiss.jpg "Zahnärztliche Untersuchung mit Fokus auf Zähne und Mundraum. Bild von [marcofedermann via Pixabay](https://pixabay.com/photos/teeth-dentist-tooth-dental-mouth-6062743/), Pixabay Content License, veröffentlicht am 3. März 2021.")<!-- style="max-width: 300px; width: 100%" -->
 
 </div>
 </section>
@@ -393,7 +393,7 @@ Ziehe die richtigen Antworten in das Feld.
 </div>
 <div class="flex-child-2 center">
 
-![Gasflaschen](assets/images/fuenf_feuerloescher.jpg "_Quelle: Pixabay, Foto-Rabe_")<!-- style="max-width: 300px; width: 100%" -->
+![Sechs rote Feuerlöscher stehen im Freien nebeneinander auf dem Boden.](assets/images/fuenf_feuerloescher.jpg "Sechs Feuerlöscher stehen draußen bereit. Bild von [Foto-Rabe via Pixabay](https://pixabay.com/photos/fire-extinguisher-fire-fire-fighting-970162/), Pixabay Content License, veröffentlicht am 6. Oktober 2015.")<!-- style="max-width: 300px; width: 100%" -->
 
 </div>
 </section>
@@ -496,7 +496,7 @@ Ziehe die richtigen Antworten in das Feld.
 </div>
 <div class="flex-child-2 center">
 
-![Arbeitsschutzzeichen](assets/images/schilder_an_zaun.jpg "_Quelle: Pixabay, planet fox_")<!-- style="max-width: 300px; width: 100%" -->
+![Arbeitsschutzschild mit Hinweisen zu Helm- und Fußschutzpflicht an einem Bauzaun.](assets/images/schilder_an_zaun.jpg "Arbeitsschutzschild mit Sicherheitshinweisen an einem Bauzaun. Bild von [planet_fox via Pixabay](https://pixabay.com/de/photos/arbeitsschutz-schild-bauzaun-4911106/), Pixabay Content License, veröffentlicht am 8. März 2020.")<!-- style="max-width: 300px; width: 100%" -->
 
 </div>
 </section>
@@ -505,5 +505,5 @@ Ziehe die richtigen Antworten in das Feld.
 
 
 <center>
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 </center>
